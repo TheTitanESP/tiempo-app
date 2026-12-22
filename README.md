@@ -1,6 +1,6 @@
 ﻿# Tiempo
 
-App del tiempo para Android, ligera y sin anuncios. Previsión detallada, radar, mar y playas, incendios, calidad del aire, terremotos y avisos, todo en una app de **141 KB**.
+App del tiempo para Android, ligera y sin anuncios. Previsión detallada, radar, viento, mar y playas, incendios, calidad del aire, terremotos y avisos, todo en una app de **162 KB**.
 
 **[Descargar la última versión](../../releases/latest)** · Android 8.0 o superior
 
@@ -16,19 +16,20 @@ App del tiempo para Android, ligera y sin anuncios. Previsión detallada, radar,
 - Cada día se abre con su detalle; los avisos oficiales de AEMET aparecen en el día al que afectan.
 - Varias ciudades, con búsqueda por nombre o, si quieres, con tu ubicación.
 
-**Radar**, en un mapa a pantalla completa con zoom y un botón para volver a tu ciudad, con cuatro capas:
-- **Lluvia**: la medida por el radar en las últimas horas y la previsión de las próximas, con animación.
-- **Incendios**: el riesgo de AEMET coloreado por zonas y los focos de calor vistos por los satélites de la NASA en las últimas 24 h.
+**Radar**, en un mapa a pantalla completa con zoom y un botón para volver a tu ciudad, con cinco capas:
+- **Lluvia**: la medida por el radar en las últimas horas y la previsión de las próximas, con animación. La previsión tiene más detalle alrededor de tu ciudad y al ampliar el mapa.
+- **Viento**: flechas hacia donde va, con colores según la velocidad, para las próximas 24 horas. Amplía la zona que quieras y toca un punto para ver su viento y sus rachas.
+- **Incendios**: el riesgo de AEMET coloreado por zonas y los focos de calor vistos por los satélites de la NASA en las últimas 24 h, con las flechas del viento encima y una barra de horas. Toca un foco para ver cuándo se vio, el viento allí en las próximas 12 horas y si va a girar o arreciar. Es orientativo: no sirve para decidir en un incendio; si ves uno, llama al 112.
 - **Playas**: las zonas de baño oficiales cercanas con la calidad de su agua (Excelente, Buena, Suficiente o Insuficiente).
 - **Terremotos**: los de los últimos 10 días en España y alrededores, con su tamaño y color según la magnitud. Toca uno para ver dónde, cuándo y a qué distancia.
 
-Cada capa solo descarga sus datos cuando la tocas.
+Playas, terremotos y focos solo se descargan cuando tocas su capa. La previsión de lluvia y de viento se pide junta y se guarda una hora.
 
 **Mar**
 - Temperatura del agua, altura y dirección de las olas, periodo y estado del mar con la escala Douglas (la que usa AEMET).
 - Levante o poniente, viento y rachas, hora a hora y para 7 días.
 - **¿Día de playa?**: una nota para cada día (Ideal, Buena, Regular o Mala) que junta temperatura, agua, viento, oleaje, lluvia y nubes, y explica qué es lo que más pesa.
-- **Bandera estimada** (verde, amarilla o roja) según el oleaje, el viento y la corriente. Es un cálculo orientativo, no la bandera oficial de la playa.
+- **Bandera estimada** (verde, amarilla o roja) según el oleaje, el viento y la corriente. Con un aviso de AEMET en vigor nunca sale verde, y se ve el aviso con su horario. Es un cálculo orientativo, no la bandera oficial de la playa.
 - **Calidad del agua oficial** de las playas más cercanas, con acceso al mapa.
 - En ciudades de interior muestra el mar de la playa más cercana; si está a más de 100 km, Mar y Playas no aparecen.
 
@@ -49,11 +50,15 @@ Cada capa solo descarga sus datos cuando la tocas.
 
 **Widget** para la pantalla de inicio que se adapta a cualquier tamaño: desde solo la temperatura hasta las próximas horas y varios días.
 
+**Sin conexión o con el servidor caído**
+- Enseña lo último guardado, puesto al día con la previsión que ya traía y con la hora de los datos.
+- Si una descarga falla, la app lo reintenta sola.
+
 ## Por qué es diferente
 
 | | Tiempo |
 |---|---|
-| Tamaño de la app | 141 KB |
+| Tamaño de la app | 162 KB |
 | Anuncios | Ninguno |
 | Rastreo y analíticas | Ninguno: la app solo se conecta a las fuentes de datos de abajo |
 | Cuenta o registro | No hace falta |
@@ -66,8 +71,8 @@ Está escrita en Java puro, sin librerías externas, con los iconos dibujados en
 ## Instalar y actualizar
 
 1. Descarga el APK de la [última versión](../../releases/latest) desde el móvil.
-2. Ábrelo y, si Android lo pide, permite instalar apps de esa fuente. Si Play Protect avisa, pulsa **Más detalles → Instalar de todas formas**.
-3. La app avisa sola de las versiones nuevas al abrirla (como mucho una vez por hora). También puedes mirarlo en **Opciones → Buscar actualización**.
+2. Ábrelo y, si Android lo pide, permite instalar apps de esa fuente. Si Play Protect pregunta, contesta en su ventana: puedes dejar que analice la app o abrir **Más detalles** para instalarla sin analizar. Si la cierras, no se instala.
+3. La app avisa sola de las versiones nuevas al abrirla (como mucho una vez por hora). También puedes mirarlo en **Opciones → Buscar actualización**. Si la descarga se corta, lo reintenta sola.
 
 ¿Ideas, mejoras o algún fallo? En la app, **Opciones → Enviar opinión**.
 
@@ -81,7 +86,7 @@ Está escrita en Java puro, sin librerías externas, con los iconos dibujados en
 
 ## Fuentes de datos
 
-- Previsión, mar y calidad del aire: [Open-Meteo.com](https://open-meteo.com/) (licencia [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/)). Los datos de mar y de calidad del aire y polen vienen del programa europeo Copernicus (CAMS y Copernicus Marine).
+- Previsión, viento, mar y calidad del aire: [Open-Meteo.com](https://open-meteo.com/) (licencia [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/)). Los datos de mar y de calidad del aire y polen vienen del programa europeo Copernicus (CAMS y Copernicus Marine).
 - Avisos oficiales, pluviómetros y riesgo de incendio: [AEMET](https://www.aemet.es/), Agencia Estatal de Meteorología.
 - Focos de calor: [NASA FIRMS](https://firms.modaps.eosdis.nasa.gov/) (satélites VIIRS y MODIS).
 - Calidad del agua de baño: [Agencia Europea de Medio Ambiente](https://www.eea.europa.eu/) (datos de Náyade en España).
