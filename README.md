@@ -1,6 +1,6 @@
 ﻿# Tiempo
 
-App del tiempo para Android, ligera y sin anuncios. Previsión detallada, radar, viento, mar y playas, incendios, calidad del aire, terremotos y avisos, todo en una app de **162 KB**.
+App del tiempo para Android, ligera y sin anuncios. Previsión detallada, radar, viento, mar y playas, incendios, calidad del aire, terremotos y avisos, todo en una app de **170 KB**.
 
 **[Descargar la última versión](../../releases/latest)** · Android 8.0 o superior
 
@@ -13,6 +13,8 @@ App del tiempo para Android, ligera y sin anuncios. Previsión detallada, radar,
 - **Histórico de lluvia**: lo que ha llovido en la última hora, 12 h y 24 h, con el pluviómetro de AEMET más cercano cuando lo hay.
 - Lluvia de los próximos minutos (cada 15 min) y cuántos mm caerán en el día, con aviso cuando la cantidad es poco probable.
 - **Riesgo de incendio** del día en tu zona (España), con el nivel oficial de AEMET.
+- **Fase de la luna** y cuánto falta para la llena.
+- **Compartir**: manda la previsión del día que estés viendo, en un texto corto, por la app que quieras.
 - Cada día se abre con su detalle; los avisos oficiales de AEMET aparecen en el día al que afectan.
 - Varias ciudades, con búsqueda por nombre o, si quieres, con tu ubicación.
 
@@ -44,11 +46,14 @@ Playas, terremotos y focos solo se descargan cuando tocas su capa. La previsión
 - Lluvia: elige la intensidad, la probabilidad y con cuánta antelación.
 - Avisos oficiales de AEMET: amarillo, naranja o rojo.
 - Índice UV alto.
+- **Helada**: si la mínima va a bajar a 2°, 0° o -3°, hasta 24 horas antes y una vez por noche.
+- **Viento fuerte**: con rachas desde 50, 70 o 90 km/h, hasta 24 horas antes y una vez al día.
 - Terremotos cercanos a partir de la magnitud que elijas.
 - **Incendios**: focos de calor detectados por satélite a 10, 25, 50 o 100 km de tus ciudades.
 - Resumen de la mañana a la hora que elijas: temperaturas, lluvia, UV y si es buen día de playa.
+- **Horas de silencio**: en el tramo que elijas, los avisos llegan sin sonido ni vibración. Los rojos de AEMET y los de incendios suenan siempre, salvo que el móvil esté en silencio o en No molestar.
 
-**Widget** para la pantalla de inicio que se adapta a cualquier tamaño: desde solo la temperatura hasta las próximas horas y varios días.
+**Widget** para la pantalla de inicio que se adapta a cualquier tamaño: desde solo la temperatura hasta las próximas horas y varios días, con la fase de la luna si hay sitio.
 
 **Sin conexión o con el servidor caído**
 - Enseña lo último guardado, puesto al día con la previsión que ya traía y con la hora de los datos.
@@ -58,7 +63,7 @@ Playas, terremotos y focos solo se descargan cuando tocas su capa. La previsión
 
 | | Tiempo |
 |---|---|
-| Tamaño de la app | 162 KB |
+| Tamaño de la app | 170 KB |
 | Anuncios | Ninguno |
 | Rastreo y analíticas | Ninguno: la app solo se conecta a las fuentes de datos de abajo |
 | Cuenta o registro | No hace falta |
