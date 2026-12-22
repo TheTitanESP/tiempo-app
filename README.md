@@ -65,7 +65,7 @@ Playas, terremotos y focos solo se descargan cuando tocas su capa. La previsión
 |---|---|
 | Tamaño de la app | 174 KB |
 | Anuncios | Ninguno |
-| Rastreo y analíticas | Ninguno: la app solo se conecta a las fuentes de datos de abajo |
+| Rastreo y analíticas | Ninguno: la app solo se conecta a las fuentes de datos de abajo, a sus dos webs de apoyo y a GitHub para buscar actualizaciones |
 | Cuenta o registro | No hace falta |
 | Ubicación | Solo si pulsas "Mi ubicación" al añadir una ciudad: una vez, aproximada y nunca en segundo plano |
 | Segundo plano | Nada, salvo que actives algún aviso. Entonces Android la despierta cada pocas horas, solo con red y agrupada con otras tareas |
@@ -98,5 +98,7 @@ Está escrita en Java puro, sin librerías externas, con los iconos dibujados en
 - Terremotos: [IGN](https://www.ign.es/), Instituto Geográfico Nacional.
 - Radar: [RainViewer](https://www.rainviewer.com/).
 - Mapas: © colaboradores de [OpenStreetMap](https://www.openstreetmap.org/copyright).
+
+La lluvia de los pluviómetros llega a través de las webs de la propia app (tiempo-app-djw.pages.dev y tiempo-app-reserva.netlify.app), que también dan los avisos, el riesgo de incendio y los terremotos si AEMET o el IGN no responden.
 
 Este repositorio solo guarda las versiones publicadas (APK).
