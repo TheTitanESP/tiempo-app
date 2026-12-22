@@ -1,6 +1,6 @@
 ﻿# Tiempo
 
-App del tiempo para Android, ligera y sin anuncios. Previsión detallada, radar, viento, mar y playas, incendios, calidad del aire, terremotos y avisos, todo en una app de **170 KB**.
+App del tiempo para Android, ligera y sin anuncios. Previsión detallada, radar, viento, mar y playas, incendios, calidad del aire, terremotos y avisos, todo en una app de **174 KB**.
 
 **[Descargar la última versión](../../releases/latest)** · Android 8.0 o superior
 
@@ -13,7 +13,7 @@ App del tiempo para Android, ligera y sin anuncios. Previsión detallada, radar,
 - **Histórico de lluvia**: lo que ha llovido en la última hora, 12 h y 24 h, con el pluviómetro de AEMET más cercano cuando lo hay.
 - Lluvia de los próximos minutos (cada 15 min) y cuántos mm caerán en el día, con aviso cuando la cantidad es poco probable.
 - **Riesgo de incendio** del día en tu zona (España), con el nivel oficial de AEMET.
-- **Fase de la luna** y cuánto falta para la llena.
+- **Fase de la luna**, cuánto falta para la llena y las fechas de las próximas fases.
 - **Compartir**: manda la previsión del día que estés viendo, en un texto corto, por la app que quieras.
 - Cada día se abre con su detalle; los avisos oficiales de AEMET aparecen en el día al que afectan.
 - Varias ciudades, con búsqueda por nombre o, si quieres, con tu ubicación.
@@ -63,7 +63,7 @@ Playas, terremotos y focos solo se descargan cuando tocas su capa. La previsión
 
 | | Tiempo |
 |---|---|
-| Tamaño de la app | 170 KB |
+| Tamaño de la app | 174 KB |
 | Anuncios | Ninguno |
 | Rastreo y analíticas | Ninguno: la app solo se conecta a las fuentes de datos de abajo |
 | Cuenta o registro | No hace falta |
