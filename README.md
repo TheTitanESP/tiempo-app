@@ -53,7 +53,7 @@ Playas, terremotos y focos solo se descargan cuando tocas su capa. La previsión
 - Resumen de la mañana a la hora que elijas: temperaturas, lluvia, UV y si es buen día de playa.
 - **Horas de silencio**: en el tramo que elijas, los avisos llegan sin sonido ni vibración. Los rojos de AEMET y los de incendios suenan siempre, salvo que el móvil esté en silencio o en No molestar.
 
-**Widget** para la pantalla de inicio que se adapta a cualquier tamaño: desde solo la temperatura hasta las próximas horas y varios días, con la fase de la luna si hay sitio.
+**Widget** para la pantalla de inicio que se adapta a cualquier tamaño: desde solo la temperatura hasta las próximas horas y varios días, con la hora actual y la fase de la luna si hay sitio. El fondo se puede hacer transparente para que se vea tu foto; se ajusta desde el engranaje del propio widget.
 
 **Sin conexión o con el servidor caído**
 - Enseña lo último guardado, puesto al día con la previsión que ya traía y con la hora de los datos.
