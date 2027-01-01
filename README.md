@@ -1,6 +1,6 @@
 ﻿# Tiempo
 
-App del tiempo para Android, ligera y sin anuncios. Previsión detallada, radar, viento, mar y playas, incendios, calidad del aire, terremotos y avisos, todo en una app de **174 KB**.
+App del tiempo para Android, ligera y sin anuncios. Previsión detallada, radar, viento, mar y playas, incendios, calidad del aire, terremotos y avisos, todo en una app de **186 KB**.
 
 **[Descargar la última versión](../../releases/latest)** · Android 8.0 o superior
 
@@ -17,6 +17,7 @@ App del tiempo para Android, ligera y sin anuncios. Previsión detallada, radar,
 - **Compartir**: manda la previsión del día que estés viendo, en un texto corto, por la app que quieras.
 - Cada día se abre con su detalle; los avisos oficiales de AEMET aparecen en el día al que afectan.
 - Varias ciudades, con búsqueda por nombre o, si quieres, con tu ubicación.
+- **Con [H2O](https://github.com/TheTitanESP/h2o-app)**, la app de avisos para beber agua: si lo eliges allí, recibe los nombres de tus ciudades y el clima medio de una, sin sus coordenadas. Ninguna otra app puede leerlos.
 
 **Radar**, en un mapa a pantalla completa con zoom y un botón para volver a tu ciudad, con cinco capas:
 - **Lluvia**: la medida por el radar en las últimas horas y la previsión de las próximas, con animación. La previsión tiene más detalle alrededor de tu ciudad y al ampliar el mapa.
@@ -63,7 +64,7 @@ Playas, terremotos y focos solo se descargan cuando tocas su capa. La previsión
 
 | | Tiempo |
 |---|---|
-| Tamaño de la app | 174 KB |
+| Tamaño de la app | 186 KB |
 | Anuncios | Ninguno |
 | Rastreo y analíticas | Ninguno: la app solo se conecta a las fuentes de datos de abajo, a sus dos webs de apoyo y a GitHub para buscar actualizaciones |
 | Cuenta o registro | No hace falta |
@@ -91,7 +92,7 @@ Está escrita en Java puro, sin librerías externas, con los iconos dibujados en
 
 ## Fuentes de datos
 
-- Previsión, viento, mar y calidad del aire: [Open-Meteo.com](https://open-meteo.com/) (licencia [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/)). Los datos de mar y de calidad del aire y polen vienen del programa europeo Copernicus (CAMS y Copernicus Marine).
+- Previsión, viento, mar, calidad del aire e histórico del clima: [Open-Meteo.com](https://open-meteo.com/) (licencia [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/)). Los datos de mar y de calidad del aire y polen vienen del programa europeo Copernicus (CAMS y Copernicus Marine).
 - Avisos oficiales, pluviómetros y riesgo de incendio: [AEMET](https://www.aemet.es/), Agencia Estatal de Meteorología.
 - Focos de calor: [NASA FIRMS](https://firms.modaps.eosdis.nasa.gov/) (satélites VIIRS y MODIS).
 - Calidad del agua de baño: [Agencia Europea de Medio Ambiente](https://www.eea.europa.eu/) (datos de Náyade en España).
