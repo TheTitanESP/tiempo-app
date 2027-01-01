@@ -17,7 +17,7 @@ App del tiempo para Android, ligera y sin anuncios. Previsión detallada, radar,
 - **Compartir**: manda la previsión del día que estés viendo, en un texto corto, por la app que quieras.
 - Cada día se abre con su detalle; los avisos oficiales de AEMET aparecen en el día al que afectan.
 - Varias ciudades, con búsqueda por nombre o, si quieres, con tu ubicación.
-- **Con [H2O](https://github.com/TheTitanESP/h2o-app)**, la app de avisos para beber agua: si lo eliges allí, recibe los nombres de tus ciudades y el clima medio de una, sin sus coordenadas. Ninguna otra app puede leerlos.
+- **Con [H2O](https://github.com/TheTitanESP/h2o-app)**, la app de avisos para beber agua: si lo eliges allí, recibe los nombres de tus ciudades y el clima medio y la temperatura prevista de una, sin sus coordenadas. Ninguna otra app puede leerlos.
 
 **Radar**, en un mapa a pantalla completa con zoom y un botón para volver a tu ciudad, con cinco capas:
 - **Lluvia**: la medida por el radar en las últimas horas y la previsión de las próximas, con animación. La previsión tiene más detalle alrededor de tu ciudad y al ampliar el mapa.
